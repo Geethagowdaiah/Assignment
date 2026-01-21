@@ -51,3 +51,4 @@ console.log(fruit[1]);
 console.log(fruitvalue[3]);
 
 // Home work 
+//Function
